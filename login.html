@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Login | EmpowerHR</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<nav>
+    <h1>EmpowerHR</h1>
+    <a href="admin_login.php">Admin Login</a>
+</nav>
+
+<div class="container relative">
+    <div class="glass-card">
+        <h2>Employee Login</h2>
+        <p class="subtitle">Enter your credentials to submit feedback.</p>
+
+        <form action="login.php" method="POST">
+            <div class="form-group">
+                <input type="email" name="email" placeholder="Email Address" required>
+            </div>
+            
+            <div class="form-group">
+                <input type="password" name="password" placeholder="Password" required>
+            </div>
+            
+            <button type="submit" class="btn-primary">Login</button>
+        </form>
+    </div>
+</div>
+
+</body>
+</html>
